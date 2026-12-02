@@ -40,20 +40,20 @@ export default function OurStory() {
             className="h-full w-full"
           />
         </div>
-        <div aria-hidden="true" className="absolute inset-0 bg-black/30" />
+        <div aria-hidden="true" className="absolute inset-0 bg-black/10" />
 
         {/* Card */}
         <div className="relative flex items-center justify-center px-3 py-4 sm:px-8 sm:py-10 lg:px-20">
-          <div className="w-full max-w-5xl border-t-4 border-[#C5A84C] bg-white/95 p-4 shadow-xl sm:p-7 lg:p-8">
+          <div className="w-full max-w-5xl border-t-4 border-[#C5A84C] bg-white p-4 shadow-xl sm:p-7 lg:p-8">
             <div className="grid gap-4 md:grid-cols-2 md:gap-10">
               {/* Left: story */}
               <div>
-                <p className="text-[10px] font-medium uppercase tracking-widest text-[#C5A84C] sm:text-xs">
+                <p className="text-sm font-medium uppercase tracking-widest text-[#C5A84C] sm:text-[15px]">
                   Raaj Anandam Aushadhi
                 </p>
                 <h2
                   id="story-heading"
-                  className="mt-1 text-[20px] font-medium text-gray-800 sm:text-[22px] lg:text-[28px]"
+                  className="mt-1 text-[20px] font-medium text-gray-800 sm:text-[22px] lg:text-[28px] xl:text-3xl"
                 >
                   Our Story
                 </h2>
@@ -77,7 +77,7 @@ export default function OurStory() {
 
               {/* Right: values */}
               <div className="md:border-l md:border-gray-200 md:pl-10">
-                <h3 className="text-[15px] font-medium text-gray-800 sm:text-lg">
+                <h3 className="text-[15px] font-medium text-gray-800 sm:text-lg xl:text-xl">
                   What We Stand For
                 </h3>
                 <ul className="mt-2 space-y-2.5 sm:mt-3 sm:space-y-4">
@@ -105,7 +105,7 @@ export default function OurStory() {
             </div>
 
             {/* Note */}
-            <p className="mt-3 border-t border-gray-200 pt-2 text-[10px] leading-snug text-gray-500 sm:mt-5 sm:pt-3 sm:text-xs">
+            <p className="mt-3 border-t border-gray-200 pt-2 text-[10px] leading-snug text-gray-500 text-center sm:mt-5 sm:pt-3 sm:text-xs">
               Our products are traditional Ayurvedic wellness products and are
               not a substitute for medical advice. Please consult a qualified
               healthcare professional before use, especially if you are

@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -6,19 +5,15 @@ import founderImage from "@/assets/founder.jpg";
 
 export default function FounderSection() {
   return (
-    <section
-      aria-labelledby="founder-heading"
-      className="bg-[#FAFAFA]"
-    >
+    <section aria-labelledby="founder-heading" className="bg-[#FAFAFA]">
       <div className="mx-auto grid items-center gap-8 py-10 sm:py-14 md:grid-cols-2 md:gap-12 px-4 sm:px-6 lg:px-8 lg:px-20">
-
         {/* Image */}
-        <div className="mx-auto w-full max-w-xs sm:max-w-sm md:w-[413px] md:max-w-none">
+        <div className="mx-auto w-full  max-w-xs sm:max-w-sm md:w-[413px] md:max-w-none">
           <Image
             src={founderImage}
             alt="Dr. Arti, Founder of Raaj Anandam Aushadhi"
             sizes="(min-width: 768px) 413px, 90vw"
-            className="h-auto w-full object-cover"
+            className="h-auto w-full rounded-lg object-cover"
           />
         </div>
 
@@ -54,15 +49,13 @@ export default function FounderSection() {
           </p>
 
           {/* CTA Buttons */}
-          <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
-
+          <div className="mt-8 flex w-full flex-col items-center gap-2 sm:w-auto sm:flex-row sm:items-center sm:gap-2 md:gap-6">
             {/* Consultation Button */}
             <Link
               href="/appointment"
-              className="group inline-flex items-center justify-center gap-3 bg-[#C47732] px-6 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#A85F24] hover:shadow-lg sm:text-base"
+              className="group inline-flex w-full items-center justify-center gap-3 bg-[#C47732] px-6 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#A85F24] hover:shadow-lg sm:w-auto sm:text-base"
             >
               Book an Online Consultation
-
               <ArrowRight
                 className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
                 aria-hidden="true"
@@ -72,23 +65,17 @@ export default function FounderSection() {
             {/* Know More Button */}
             <Link
               href="/founder"
-            className="group inline-flex items-center gap-2 text-sm font-semibold text-[#343434] transition-colors duration-300 hover:text-[#C47732] sm:text-base"
+              className="group inline-flex w-full items-center justify-center gap-3 bg-black px-6 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#373333] hover:shadow-lg sm:w-auto sm:text-base"
             >
-              <span className="border-b-2 border-transparent pb-1 transition-colors group-hover:border-[#C47732]">
-                Know More About Dr. Arti
-              </span>
-
+              Know More About Dr. Arti
               <ArrowRight
-                className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-[#C47732]"
+                className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
                 aria-hidden="true"
               />
             </Link>
-
           </div>
         </div>
       </div>
     </section>
   );
 }
-
-

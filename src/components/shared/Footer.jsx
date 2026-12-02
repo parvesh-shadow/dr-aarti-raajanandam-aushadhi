@@ -4,9 +4,10 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
-import logo from "@/assets/logo.svg";
+// import logo from "@/assets/logo.svg";
 import SocialIcon from "@/components/shared/SocialIcon";
 import { platformLabel } from "@/lib/socials";
+import logo from "@/assets/logoNavbar.jpeg";
 
 // ---------- Static content (footer sab jagah same) ----------
 const TAGLINE =
@@ -94,15 +95,15 @@ export default function Footer({ phone = "", email = "", socials = [] }) {
             <Link
               href="/"
               aria-label="Raaj Anandam Aushadhi home"
-              className="shrink-0 rounded-full bg-white p-1"
+              className="shrink-0   p-1"
             >
               <Image
                 src={logo}
                 alt="Raaj Anandam Aushadhi"
-                className="h-14 w-14 rounded-full object-cover md:h-[72px] md:w-[72px] xl:h-24 xl:w-24"
+                className="   rounded-full h-12 w-auto max-w-none object-contain sm:h-14 xl:h-[72px]"
               />
             </Link>
-            <p className="max-w-[240px] text-sm xl:max-w-[200px] xl:text-[18px]">
+            <p className="max-w-[240px]  text-sm xl:max-w-[200px] xl:text-[18px]">
               {TAGLINE}
             </p>
           </div>

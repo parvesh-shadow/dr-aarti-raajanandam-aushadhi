@@ -100,17 +100,17 @@ export default function FertilityJourney() {
         </div>
 
         {/* Content card: below photos on mobile, overlapping on desktop */}
-        <div className="bg-gray-100 px-6 py-7 text-center sm:px-14 lg:absolute lg:bottom-0 lg:left-[16.6%] lg:z-10 lg:flex lg:h-[39.61%] lg:w-[66.8%] lg:flex-col lg:items-center lg:justify-center lg:px-[2cqw] lg:py-0">
+        <div className="bg-white px-6 py-7 border-4 border-[#C5A84C] rounded-t-4xl text-center sm:px-14 lg:absolute lg:bottom-0 lg:left-[16.6%] lg:z-10 lg:flex lg:h-[45%] lg:w-[66.8%] lg:flex-col lg:items-center lg:justify-center lg:px-[2cqw] lg:py-0">
           <h2
             id="journey-heading"
-            className="text-xl font-semibold leading-snug text-gray-900 sm:text-2xl lg:text-[clamp(17px,1.7cqw,24px)] lg:leading-[1.3]"
+            className="text-xl font-semibold pt-6 leading-snug text-gray-900 sm:text-2xl lg:text-[clamp(17px,1.7cqw,24px)] xl:text-3xl lg:leading-[1.3]"
           >
             Every Fertility Journey Deserves
             <br />
             Understanding and Care
           </h2>
 
-          <div className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-gray-800 max-lg:space-y-3 lg:mt-[1.2cqw] lg:max-w-[56cqw] lg:text-[clamp(11.5px,1.12cqw,16px)] lg:leading-[1.32]">
+          <div className="mx-auto mt-4 max-w-2xl  text-sm pb-6 leading-relaxed text-gray-800 max-lg:space-y-3 lg:mt-[1.2cqw] lg:max-w-[56cqw] lg:text-[clamp(11.5px,1.12cqw,16px)] lg:leading-[1.32]">
             <p>
               Fertility is a deeply personal journey. We believe women deserve
               compassionate support, accessible information and a thoughtful
